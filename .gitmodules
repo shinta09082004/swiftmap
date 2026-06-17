@@ -1,0 +1,3 @@
+[submodule "greenbattery"]
+	path = greenbattery
+	url = https://github.com/shinta09082004/greenbattery.git
