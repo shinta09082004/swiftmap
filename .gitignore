@@ -1,0 +1,12 @@
+.claude/
+greenbattery/
+greenbattery/cache/
+greenbattery/data/
+greenbattery/__pycache__/
+greenbattery/src/__pycache__/
+greenbattery/scripts/__pycache__/
+greenbattery/*.pyc
+greenbattery/server_log.txt
+greenbattery/server_err.txt
+greenbattery/install_log.txt
+greenbattery/AI_CONTEXT_SPEC_export.zip
